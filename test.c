@@ -6,22 +6,57 @@
 #include <stdlib.h>
 
 int string_len(const char *cha);
+void string_copy(char *dest, const char *src);
 
 int main() {
 
     // char *str;
-     char arr[] = "Hi";
-    char *str = malloc(strlen(arr) + 1);
+     char arr[] = "Hi1234567890";
+    char str[20];
 
-    int i;
-    for(i=0; arr[i] != '\0'; i++) {
+    string_copy(str, arr);
+     printf("copied string %s and original string %s \n", str, arr);
+    printf("copied string %d and original string %d\n", strlen(str), strlen(arr));
+    printf("recurcive len str %d recursive len arr %d \n", string_len(str), string_len(arr));
 
-        str[i] = arr[i];
-    }
-
-  str[i] = '\0';
-    printf("copied string %s and original string %s \n", arr, str);
-    printf("copied string %d and original string %d \n", strlen(arr), strlen(str));
     return 0;
+}
+
+int string_len(const char *cha)
+{
+    if(*cha == '\0')
+        return 0;
+
+    return 1 + string_len(cha + 1);
+}
+
+void string_copy(char *dest, const char *src)
+{
+    // while(*src != '\0')
+    // {
+    //     *dest = *src;
+    //     src++;
+    //     dest++;
+    // }
+
+    int i=0; 
+    for(i=0; src[i] != '\0'; i++)
+    {
+        dest[i] = src[i];
+
+    }
+    dest[i] = '\0';
+
+    //return *dest;
+}
+
+
+void string_re_copy(char *dest, const char *src, unsigned int n )
+{
+    *dest = *src;
+    if(*src != '\0' && n>1)
+    {
+        string_re_copy(dest + 1, src + 1, n - 1);
+    }
 }
 

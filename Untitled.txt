@@ -1,0 +1,1902 @@
+//////////////////////////////////////////////////////////////////////////////////////
+
+
+I am myself Bhargav, Completed my graduation in sri indu college hyd, And i have around 4 years of experience in Embedded and silicon domain. I started my carrer as a trinee at jkc technosoft and i got the opertunity in nibav lifts privt limited as an Embedded software Developer. I worked for 2 years in nibav lifts, its a product based company which manufacture the lifts. And After I have joined in the smartSoc here I worked for 2 different clients one is Qualcomm. In QUALCOMM I wored for 1 years as Validation Engineer for Pre and post silicon validation and Emulation. And I worked around 1 year in the blaize technologies for Test development and validation. 
+So in this 4 years of experience i have worked with different technologies. I have extensively used C language, used basic python script for test development also used the Assembly language in the blaize with their own instruction set. Also written the yaml script.
+And I have worked on different controllers and processors and AI chips form ARM cortex which Arduino, ESP32, STM32 different series and GSP graphical streaming processor which i have worked in the Blaize. Used different tools for debugging and code development like Keil, Vscode, STM32 cube and Max ides. Also used Trace32, TCSIM, Different log collecting tools including leds, DMM, DSO, Logic analyzers, Protocol analyzers, TTL's, STLinker and different hardware tools for the debugging. I also worked with different protocols like UART, I2C, SPI protocols.  
+
+
+////////////////////////////////////////////////////////////////////////////////////////////////////
+
+
+ 1 Linked list
+ 2 Sorting 
+ 3 Searching
+ 4 UART 
+ 5 I2C 
+ 6 SPI
+ 7 Strings
+ 8 Structure Union
+ 9 Bit manipulation
+10 Enum's
+11 Function Pointers
+
+
+////////////////////
+
+VS code 
+STM32 Cube IDE
+STM32 Cube Mx
+TeraTerm 
+HTerm
+Need permission for the mounting devices
+Keil IDE 
+Serial Port access
+Ubuntu Installation
+
+
+Check_Sum :- 0x41 
+
+Data :- 0xAA 0x55 0xCC
+
+
+Total = (0XAA + 0x55 + 0xCC)
+Tx = Total + 0x41
+Rx = Total - 0x41
+
+Data :- 0XAA + 0x55 + 0xCC
+
+
+Uart initializing
+
+
+ Pins
+
+
+
+
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+
+
+
+Array C/C++ Programs
+Last Updated : 23 Jul, 2025
+C Program to find sum of elements in a given array
+C program to find largest element in an array
+C program to multiply two matrices
+C/C++ Program for Given an array A[] and a number x, check for pair in A[] with sum as x
+C/C++ Program for Majority Element
+C/C++ Program for Find the Number Occurring Odd Number of Times
+C/C++ Program for Largest Sum Contiguous Subarray
+C/C++ Program for Find the Missing Number
+C/C++ Program for Search an element in a sorted and pivoted array
+C/C++ Program for Merge an array of size n into another array of size m+n
+C/C++ Program for Median of two sorted arrays
+C/C++ Program for Write a program to reverse an array
+C/C++ Program for Program for array rotation
+C/C++ Program for Reversal algorithm for array rotation
+C/C++ Program for Block swap algorithm for array rotation
+C/C++ Program for Maximum sum such that no two elements are adjacent
+C/C++ Program for Leaders in an array
+C/C++ Program for Sort elements by frequency | Set 1
+C/C++ Program for Count Inversions in an array
+C/C++ Program for Two elements whose sum is closest to zero
+C/C++ Program for Find the smallest and second smallest element in an array
+C/C++ Program for Check for Majority Element in a sorted array
+C/C++ Program for Maximum and minimum of an array using minimum number of comparisons
+C/C++ Program for Segregate 0s and 1s in an array
+C/C++ Program for k largest(or smallest) elements in an array | added Min Heap method
+C/C++ Program for Maximum size square sub-matrix with all 1s
+C/C++ Program for Maximum difference between two elements such that larger element appears after the smaller number
+C/C++ Program for Union and Intersection of two sorted arrays
+C/C++ Program for Floor and Ceiling in a sorted array
+C/C++ Program for A Product Array Puzzle
+C/C++ Program for Segregate Even and Odd numbers
+C/C++ Program for Find the two repeating elements in a given array
+C/C++ Program for Sort an array of 0s, 1s and 2s
+C/C++ Program for Find the Minimum length Unsorted Subarray, sorting which makes the complete array sorted
+C/C++ Program for Find duplicates in O(n) time and O(1) extra space
+C/C++ Program for Equilibrium index of an array
+C/C++ Program for Which sorting algorithm makes minimum number of memory writes?
+C/C++ Program for Turn an image by 90 degree
+C/C++ Program for Search in a row wise and column wise sorted matrix
+C/C++ Program for Next Greater Element
+C/C++ Program for Check if array elements are consecutive | Added Method 3
+C/C++ Program for Find the smallest missing number
+C/C++ Program for Count the number of occurrences in a sorted array
+C/C++ Program for Interpolation search vs Binary search
+C/C++ Program for Given an array arr[], find the maximum j – i such that arr[j] > arr[i]
+C/C++ Program for Maximum of all subarrays of size k (Added a O(n) method)
+C/C++ Program for Find whether an array is subset of another array | Added Method 3
+C/C++ Program for Find the minimum distance between two numbers
+C/C++ Program for Find the repeating and the missing | Added 3 new methods
+C/C++ Program for Print a given matrix in spiral form
+C/C++ Program for A Boolean Matrix Question
+C/C++ Program for Median in a stream of integers (running integers)
+C/C++ Program for Find a Fixed Point in a given array
+C/C++ Program for Maximum Length Bitonic Subarray
+C/C++ Program for Find the maximum element in an array which is first increasing and then decreasing
+C/C++ Program for Count smaller elements on right side
+C/C++ Program for Minimum number of jumps to reach end
+C/C++ Program for Implement two stacks in an array
+C/C++ Program for Find subarray with given sum
+C/C++ Program for Dynamic Programming | Set 14 (Maximum Sum Increasing Subsequence)
+C/C++ Program for Longest Monotonically Increasing Subsequence Size (N log N)
+C/C++ Program for Find a triplet that sum to a given value
+C/C++ Program for Find the smallest positive number missing from an unsorted array
+C/C++ Program for Find the two numbers with odd occurrences in an unsorted array
+C/C++ Program for The Celebrity Problem
+C/C++ Program for Dynamic Programming | Set 15 (Longest Bitonic Subsequence)
+C/C++ Program for Find a sorted subsequence of size 3 in linear time
+C/C++ Program for Largest subarray with equal number of 0s and 1s
+C/C++ Program for Dynamic Programming | Set 18 (Partition problem)
+C/C++ Program for Maximum Product Subarray
+C/C++ Program for Find a pair with the given difference
+C/C++ Program for Replace every element with the next greatest
+C/C++ Program for Dynamic Programming | Set 20 (Maximum Length Chain of Pairs)
+C/C++ Program for Find four elements that sum to a given value | Set 1 (n^3 solution)
+C/C++ Program for Find four elements that sum to a given value | Set 2 ( O(n^2Logn) Solution)
+C/C++ Program for Sort a nearly sorted (or K sorted) array
+C/C++ Program for Maximum circular subarray sum
+C/C++ Program for Find the row with maximum number of 1s
+C/C++ Program for Median of two sorted arrays of different sizes
+C/C++ Program for Print unique rows in a given boolean matrix
+C/C++ Program for Shuffle a given array
+C/C++ Program for Count the number of possible triangles
+C/C++ Program for Iterative Quick Sort
+C/C++ Program for Inplace M x N size matrix transpose | Updated
+C/C++ Program for Find the number of islands
+C/C++ Program for Construction of Longest Monotonically Increasing Subsequence (N log N)
+C/C++ Program for Find the first circular tour that visits all petrol pumps
+C/C++ Program for Arrange given numbers to form the biggest number
+C/C++ Program for Dynamic Programming | Set 27 (Maximum sum rectangle in a 2D matrix)
+C/C++ Program for Pancake sorting
+C/C++ Program for A Pancake Sorting Problem
+C/C++ Program for Tug of War
+C/C++ Program for Print Matrix Diagonally
+C/C++ Program for Divide and Conquer | Set 3 (Maximum Subarray Sum)
+C/C++ Program for Counting Sort
+C/C++ Program for Merge Overlapping Intervals
+C/C++ Program for Find the maximum repeating number in O(n) time and O(1) extra space
+C/C++ Program for Stock Buy Sell to Maximize Profit
+C/C++ Program for Rearrange positive and negative numbers in O(n) time and O(1) extra space
+C/C++ Program for Sort elements by frequency | Set 2
+C/C++ Program for Find a peak element
+C/C++ Program for Print all possible combinations of r elements in a given array of size n
+C/C++ Program for Given an array of of size n and a number k, find all elements that appear more than n/k times
+C/C++ Program for Find the point where a monotonically increasing function becomes positive first time
+C/C++ Program for Find the Increasing subsequence of length three with maximum product
+C/C++ Program for Find the minimum element in a sorted and rotated array
+C/C++ Program for Stable Marriage Problem
+C/C++ Program for Merge k sorted arrays | Set 1
+C/C++ Program for Radix Sort
+C/C++ Program for Move all zeroes to end of array
+C/C++ Program for Find number of pairs such that x^y > y^x
+C/C++ Program for Count all distinct pairs with difference equal to k
+C/C++ Program for Count all possible paths from top left to bottom right of a mXn matrix
+C/C++ Program for Suffix Array | Set 1 (Introduction)
+C/C++ Program for Rearrange an array so that arr[i] becomes arr[arr[i]] with O(1) extra space
+C/C++ Program for Sort n numbers in range from 0 to n^2 – 1 in linear time
+C/C++ Program for Count all possible groups of size 2 or 3 that have sum as multiple of 3
+C/C++ Program for Binary Search
+C/C++ Program for Selection Sort
+C/C++ Program for Bubble Sort
+C/C++ Program for Insertion Sort
+C/C++ Program for Merge Sort
+C/C++ Program for Heap Sort
+C/C++ Program for QuickSort
+
+
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+// Online C compiler to run C program online
+#include <stdio.h>
+int sum_num();
+int main() {
+    int a = 5;
+    printf("%d", sum_num(a));
+    return 0;
+}
+
+int sum_num(int a)
+{
+    
+    if(a == 0)
+    {
+         return 0; 
+    }
+       
+    return a + sum_num(a-1); 
+}
+
+
+#include <stdio.h>
+int sum_num();
+int main() {
+    int total_sum = sum_num();
+    
+    printf("The sum of the first 100 natural numbers is: %d\n", total_sum);
+    
+    return 0;
+}
+
+int sum_num()
+{	
+    static int n = 100;
+    if(n == 0)
+    {
+         return 0; 
+    }
+    int current_n = n;
+    n--;
+    return current_n + sum_num(); 
+}
+
+
+// Online C compiler to run C program online
+
+//set, clear, toggle, mask
+#include <stdio.h>
+
+// #define set_bit(n,pos) (n |= (1<<pos))
+// #define cler_bit(n,pos) (n = (1<<pos))
+
+int set_bit(int n, int pos);
+int clear_bit(int n, int pos);
+int toggle_bit(int n, int pos);
+int mask_bit(int n, int pos);
+int check_bit(int n, int pos);
+
+int main() {
+    int pos = 2;
+    int num = 5;
+    printf("Setting a bit %d \n", set_bit(num, pos));
+    return 0;
+}
+
+//111
+
+int set_bit(int n, int pos)
+{  
+    if(!check_bit(n,pos))
+    {
+       // printf("Setting\n");
+         n |=  (1 << (pos));
+    }
+
+    return n;
+  
+}
+
+int check_bit(int n, int pos)
+{
+     printf("%d \n", (n >> pos) & 1);
+    return (n >> pos) & 1;
+}
+
+//0101
+//0010
+
+// Online C compiler to run C program online
+#include <stdio.h>
+
+#define ARR_SIZE(X) (( sizeof(X)/ sizeof(X[0]) ))
+
+int main() {
+    int arr[2][3][4] = { 
+    {
+ 	{9,8,7,6}, 
+	{5,6,7,8}, 
+	{1,2,3,4} 
+    } , 
+    { 
+	{29,28,27,22}, 
+	{15,16,17,13} ,
+ 	{11,23,4,56} 
+    }
+			};
+    
+    int *ptr;
+    ptr = (int *)arr;
+    
+    // int a 
+    // ptr = &a;
+    
+    int len = ARR_SIZE(arr);
+    printf("\n The size of an array is %d", len);
+   // for(int )
+    
+    return 0;
+}
+
+
+
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+
+///// Calculating the avarage
+
+#include <stdio.h>
+
+#define ARR_SIZE(X)   (sizeof(X) / sizeof(X[0]))
+
+
+int main() {
+   int arr[] = {2,4,5,7,8,5,3,6};
+   
+   int avarage = 0;
+   for(int i=0; i<ARR_SIZE(arr); i++)
+   {
+       avarage += arr[i];
+        printf("The average %d \n", avarage);
+   }
+   avarage = avarage / ARR_SIZE(arr);
+   printf("The  %d \n", 40/8);
+   printf("The average is %d ", avarage);
+
+    return 0;
+}
+
+
+////////////////////////////////////////////////////////////////////////////////////////
+
+
+///// Find large number and secound large in an array
+#include <stdio.h>
+
+#define ARR_SIZE(X)   (sizeof(X) / sizeof(X[0]))
+
+
+int main() {
+   int arr[] = {2,4,5,7,8,5,3,6};
+   
+   int large = arr[0];
+   int s_large = arr[0];
+   for(int i=0; i<ARR_SIZE(arr); i++)
+   {
+      if(large < arr[i])
+      {
+          s_large = large;
+          large = arr[i];
+      }
+   }
+   
+    printf("The large num is %d and the secound large is %d", large, s_large);
+    return 0;
+}
+
+
+/////////////////////////////////////////////////////////////////////////////////
+
+
+///// copy all elements 
+#include <stdio.h>
+
+#define ARR_SIZE(X)   (sizeof(X) / sizeof(X[0]))
+
+
+int main() {
+   int arr[] = {2,4,5,7,8,5,3,6};
+ 
+  int size = ARR_SIZE(arr);
+    int *arry  = arr; //[size];
+   for(int i=0; i<size; i++)
+   {
+     arry[i] = arr[i];
+   }
+    printf("{ ");
+   for(int i=0; i<size; i++)
+   {
+       printf("%d ", arry[i]);
+   }
+   printf("}");
+    return 0;
+}
+
+
+//////////////////////////////////////////////////////////////////////////
+
+
+
+///// Merge two elements 
+#include <stdio.h>
+
+#define ARR_SIZE(X)   (sizeof(X) / sizeof(X[0]))
+
+
+int main() {
+   int arr[] = {1,2,3,4,5,6,7,8};
+    int arr2[] = {11,12};
+  int size = ARR_SIZE(arr);
+  int size2 = ARR_SIZE(arr2);
+  
+  int merge_arr[size+size2];
+
+//printf("%d ad", arr[size-1]);
+
+for(int i=0; i<size+size2; i++)
+{
+    
+    if(size<=i)
+    {
+        printf("size2 %d \n", i);
+       merge_arr[i] = arr2[i-size]; 
+    }
+    else {
+         printf("%d \n", i);
+        merge_arr[i] = arr[i]; 
+    }
+    
+}
+    printf("{ ");
+    for(int i=0; i<size+size2; i++)
+    {
+        printf("%d ", merge_arr[i]);
+    }
+   printf("}");
+    return 0;
+}
+
+
+
+/////////////////////////////////////////////////////////////////////////
+
+
+
+///// Merge all elements in two arrays
+#include <stdio.h>
+
+#define ARR_SIZE(X)   (sizeof(X) / sizeof(X[0]))
+
+
+int main() {
+   int arr[] = {1,2,3,4,5,6,7,8};
+    int arr2[] = {11,12};
+  int size = ARR_SIZE(arr);
+  int size2 = ARR_SIZE(arr2);
+  
+  int merge_arr[size+size2];
+
+//printf("%d ad", arr[size-1]);
+
+for(int i=0; i<size; i++)
+{
+         printf("%d \n", i);
+        merge_arr[i] = arr[i]; 
+}
+
+for(int i=0; i<size2; i++)
+{
+         printf("%d \n", i);
+        merge_arr[size+i] = arr2[i]; 
+}
+
+    printf("{ ");
+    for(int i=0; i<size+size2; i++)
+    {
+        printf("%d ", merge_arr[i]);
+    }
+   printf("}");
+    return 0;
+}
+
+
+
+///////////////////////////////////////////////////////////////////////////////
+
+///// finding a number (linear search)
+#include <stdio.h>
+
+int main() 
+{
+    int size, num = 7;
+    
+    printf("Enter the size of an array :\n");
+    scanf("%d", &size);
+    int arr[size];
+    printf("Enter the elements of an array :\n");
+    
+    for(int i=0; i<size; i++)
+    {
+       scanf("%d", &arr[i]); 
+    }
+    printf("{");
+    for(int i=0; i<size; i++)
+    {
+       printf(" %d", arr[i]); 
+    }
+    printf(" }");
+    
+    int flag = 1;
+    for(int i=0; i<size; i++)
+    {
+       if(num == arr[i])
+       {
+           flag = 0;
+           printf("\nThe number is present in the arry at the index : %d", i);
+       }
+       else 
+       {
+         flag += 1;  
+       }
+    }
+    
+    if(flag == 0)
+    {
+        printf("\nThe number is not present in the arry");
+    }
+    
+    
+    
+    
+    return 0;
+}
+
+
+
+//////////////////////////////////////////////////////////////////////////////////
+
+
+///// 3D array printing the data
+#include <stdio.h>
+
+#define ARR_SIZE(X) (( sizeof(X)/ sizeof(X[0]) ))
+
+int main() {
+    int arr[2][3][4] = { 
+    {
+ 	{9,8,7,6}, 
+	{5,6,7,8}, 
+	{1,2,3,4} 
+    } , 
+    { 
+	{29,28,27,22}, 
+	{15,16,17,13} ,
+ 	{11,23,4,56} 
+    }
+			};
+    
+    int *ptr;
+    ptr = (int *)arr;
+    
+    // int a 
+    // ptr = &a;
+    
+    int len = ARR_SIZE(arr);
+    printf("\n The size of an array is %d", len);
+   // for(int )
+    
+    return 0;
+}
+
+
+//////////////////////////////////////////////////////////////////////////////////
+
+
+///// Matrix multiplication
+#include <stdio.h>
+
+int main() {
+    int r1,c1,r2,c2;
+    
+    printf("Enter rows and columns of first matrix: ");
+    scanf("%d %d", &r1,&c1);
+    printf("Enter rows and columns of secound matrix: ");
+    scanf("%d %d", &r2,&c2);
+    
+    if (c1 != r2) {
+        printf("Matrix multiplication not possible.\n");
+        return 0;
+    }
+    
+    int a[r1][c1], b[r2][c2], res[r1][c2];
+    
+    printf("Enter elements of second matrix:\n");
+    for(int i=0; i<r1; i++)
+    {
+        for(int j=0; j<c1; j++)
+        {
+            scanf("%d", &a[i][j]);
+        }
+    }
+    
+    for(int i=0; i<r1; i++)
+    {
+        for(int j=0; j<c1; j++)
+        {
+            scanf("%d", &b[i][j]);
+        }
+    }
+    
+ 
+    for(int i=0; i<r1; i++)
+    {
+        for(int j=0; j<c2; j++)
+        {
+            res[i][j] = 0;
+            for(int k=0; k<c1; k++)
+            {
+                res[i][j] += a[i][k] * b[k][j];
+            }
+        }
+    }
+
+    printf("Resultant matrix:\n");
+    for (int i = 0; i < r1; i++) 
+    {
+        for (int j = 0; j < c2; j++)
+        {
+             printf("%d ", res[i][j]);
+        }
+        printf("\n");
+    }
+
+    return 0;
+}
+
+
+
+
+/////////////////////////////////////////////////////////////////////
+
+
+///// Matrix multiplication
+#include <stdio.h>
+
+int main() {
+    int r1,c1,r2,c2;
+    
+    printf("Enter rows and columns of first matrix: ");
+    scanf("%d %d", &r1,&c1);
+    printf("Enter rows and columns of secound matrix: ");
+    scanf("%d %d", &r2,&c2);
+    
+    if (c1 != r2) {
+        printf("Matrix multiplication not possible.\n");
+        return 0;
+    }
+    
+    int a[r1][c1], b[r2][c2], res[r1][c2];
+    
+    printf("Enter elements of first matrix:\n");
+    for(int i=0; i<r1; i++)
+    {
+        for(int j=0; j<c1; j++)
+        {
+            scanf("%d", &a[i][j]);
+        }
+    }
+      printf("Enter elements of second matrix:\n");
+    for(int i=0; i<r1; i++)
+    {
+        for(int j=0; j<c1; j++)
+        {
+            scanf("%d", &b[i][j]);
+        }
+    }
+     printf("First matrix\n");
+    for(int i=0; i<r1; i++)
+    {
+        for(int j=0; j<c1; j++)
+        {
+            printf("%d ", a[i][j]);
+        }
+        printf("\n");
+    }
+    printf("Secound matrix\n");
+    for(int i=0; i<r1; i++)
+    {
+        for(int j=0; j<c1; j++)
+        {
+            printf("%d ", b[i][j]);
+        }
+        printf("\n");
+    }
+    
+ 
+    for(int i=0; i<r1; i++)
+    {
+        for(int j=0; j<c2; j++)
+        {
+            res[i][j] = 0;
+            for(int k=0; k<c1; k++)
+            {
+                res[i][j] += a[i][k] * b[k][j];
+            }
+        }
+    }
+
+    printf("Resultant matrix:\n");
+    for (int i = 0; i < r1; i++) 
+    {
+        for (int j = 0; j < c2; j++)
+        {
+             printf("%d ", res[i][j]);
+        }
+        printf("\n");
+    }
+
+    return 0;
+}
+
+
+
+
+
+/////////////////////////////////////////////////////////////////////////
+
+
+///// assending and dissending order 
+#include <stdio.h>
+
+#define p printf
+#define s scanf
+#define  Arr_size(X) ( (sizeof(X))/(sizeof(X[0])) )
+
+int main() {
+    int ary[] = {1,2,3,4,5,6,7,8,9};
+    int *ptr = ary;
+    for(int i=0; i<Arr_size(ary); i++)
+    {
+        p("%d ", ary[i]);
+    }
+
+    for(int i=0; i<Arr_size(ary); i++)
+    {
+        for(int j=0; j<Arr_size(ary); j++)
+        {
+            if(ary[i] > ary[j])
+            {
+                int temp = ary[i];
+                ary[i] = ary[j];
+                ary[j] = temp;
+            }
+        }
+    }
+    printf("\n");
+    for(int i=0; i<Arr_size(ary); i++)
+    {
+        p("%d ", ary[i]);
+    }
+    
+    return 0;
+}
+
+
+//////////////////////////////////////////////////////////////////////////
+
+///// String Copy
+
+
+// Online C compiler to run C program online
+#include <stdio.h>
+#include <string.h>
+#include <stdlib.h>
+
+#define Arr_size(X)     ( sizeof(X) / sizeof(X[0]) )
+
+char* string_rev(char str[]);
+
+int main() {
+   
+   char *p = "AMBIENCE_DEVICE";
+   
+   char *ptr = p;
+   
+   int i = 0;
+   
+   while(*ptr != '\0')
+   {
+       i++;
+       ptr++;
+   }
+   
+   printf("Array size %d and string is %s and size %d \n",strlen(p), p, i);
+   
+   char *revstr = string_rev(p);
+   
+   printf("reverse string %s", revstr);
+
+    return 0;
+}
+
+char* string_rev(char str[])
+{
+  char *r = (char*)malloc(strlen(str) + 1);
+  int i;
+  for(i=0; i<strlen(str); i++)
+  {
+      r[i] = str[strlen(str)-1-i];
+  }
+  r[i] = '\0';
+  
+  
+  return r;
+}
+
+
+
+
+
+/////////////////////////////////////////////////////////////////////
+
+
+///// Substring finding in the string 
+
+#include <stdio.h>
+#include <string.h>
+
+int main() {
+    // Write C code here
+    //printf("Try programiz.pro");
+    const char str[] = "Try Code Execution in compiler";
+    
+    const char sub_str[] = "ode";
+    
+    int str_len = strlen(str);
+    int sub_str_len = strlen(sub_str);
+    printf("The str len is %d \nThe sub str len is %d \n", str_len, sub_str_len);
+    
+    if(str_len >= sub_str_len) 
+    {
+        int i=0;
+        
+        int start = 0;
+        for(i=0; str[i] != '\0'; i++)
+        {
+            // printf("i=%d \n", i);
+            int j=0;
+            int start = i;
+            while(str[i+i] != '\0' && sub_str[j] != '\0'  && str[i+j] == sub_str[j])
+            {
+                j++;
+            }
+            if (sub_str[j] == '\0') {
+            printf("Index: %d\n", start);
+            return 0;
+        }
+
+        }
+    
+    }
+    
+        
+    
+
+    return 0;
+}
+
+////////////////////////////////////////////////////////////////////////////.
+
+
+///// Substring finding in the string   
+
+#include <stdio.h>
+#include <string.h>
+
+int find_sub_string(char *str, char *sub_str);
+
+int main()
+{
+    char *str = "Stop Copy Pasting The code you dont actually understand";
+    char *sub_str = "Thecode";
+    
+    int index = find_sub_string(str, sub_str);
+    
+    if(index != -1)
+    {
+        printf("The substring is found at index %d \n", index);
+    }
+    else
+    {
+        printf("The substring is not found");
+    }
+    
+    return 0;
+}
+
+int find_sub_string(char *str, char *sub_str)
+{
+    printf("%s \n", str);
+      printf("%s \n", sub_str);
+      int i=0;
+      int j=0;
+      int start = 0;
+      for( i=0; str[i] != '\0'; i++)
+      {
+          
+          while(str[i+j] != '\0' && sub_str[j] != '\0' && str[i+j] == sub_str[j])
+          {
+              j++;
+              start = i;
+          }
+          if(sub_str[j] == '\0')
+          {
+              printf("%d ", start);
+              
+              return start;
+          }
+      }
+      
+      return -1;
+    
+}
+
+
+
+
+//////////////////////////////////////////////////////////////////////////
+
+
+//Reverse the word in a string
+
+
+#include <stdio.h>
+#include <string.h>
+
+void reverse_word(char str[], int start, int end);
+
+void reverse_word(char str[], int start, int end)
+{
+    while(start < end)
+    {
+        int temp = str[start];
+        str[start] = str[end];
+        str[end] = temp;
+        start++;
+        end--;
+        
+    }
+}
+
+
+int main() {
+    
+char str[] = "Try Code Execution in compiler";
+    
+    int str_len = strlen(str);
+    printf("The str len is %d \n", str_len);
+    
+    int start = 0; 
+    int i = 0;
+    while(str[i] != '\0')
+    {
+        if(str[i] == ' ') {
+            reverse_word(str, start, i-1);
+            start = i+1;
+        }
+       i++;
+    }
+    reverse_word(str, start, i-1);
+    printf("Reversed string: %s\n", str);
+    return 0;
+}
+
+
+//////////////////////////////////////////////////////////////////////////
+
+
+
+/////////////////////////////////////////////////////////////////////////////////////////////////////
+
+										Linear Sort
+
+////////////////////////////////////////////////////////////////////////////////////////////////////
+
+
+
+// Online C compiler to run C program online
+#include <stdio.h>
+
+#define size_Arr(X)  ( (sizeof(X)) / (sizeof(X[0])) )
+
+int main() {
+  int a[] = {11,2,4,32,44,5,6, 0};
+  printf("Array befor sort = { ");
+  
+  for(int i=0; i<size_Arr(a); i++)
+  {
+      printf("%d ", a[i]);
+  }
+  printf("}\n");
+  
+  
+  for(int i=0; i<size_Arr(a); i++)
+  {
+      for(int j=0; j<size_Arr(a); j++)
+     {
+         if(a[i]<a[j])
+         {
+            int temp = a[i];
+             a[i] = a[j];
+             a[j] = temp; 
+         }
+         
+     }
+     
+     
+  }
+  
+  printf("Array After sort = { ");
+  for(int i=0; i<size_Arr(a); i++)
+  {
+      printf("%d ", a[i]);
+  }
+  printf("}");
+  
+  
+    return 0;
+}
+
+
+
+
+/////////////////////////////////////////////////////////////////////////////////////////////////////
+
+										Selection Sort
+
+////////////////////////////////////////////////////////////////////////////////////////////////////
+
+#include <stdio.h>
+
+#define size_Arr(X)  ( (sizeof(X)) / (sizeof(X[0])) )
+
+int main() {
+  int a[] = {11,2,4,32,44,5,6, 0};
+  printf("Array befor sort = { ");
+  
+  for(int i=0; i<size_Arr(a); i++)
+  {
+      printf("%d ", a[i]);
+  }
+  printf("}\n");
+  
+  
+  for(int i=0; i<size_Arr(a); i++)
+  {
+      int min = i;
+      for(int j=i; j<size_Arr(a); j++)
+     {
+        if(a[min]>a[j])
+        {
+            min = j;
+            
+        }         
+     }
+     if(min != i)
+     {
+         int temp = a[i];
+         a[i] = a[min];
+         a[min] = temp;
+     }
+     
+  }
+  
+  printf("Array After sort = { ");
+  for(int i=0; i<size_Arr(a); i++)
+  {vvhm]
+      printf("%d ", a[i]);
+  }
+  printf("}");
+  
+  
+    return 0;
+}
+
+
+////////////////////////////////////////////////////////////////////////////////////////////////////
+
+
+
+
+
+
+// Online C compiler to run C program online
+#include <stdio.h>
+
+#define size_Arr(X)  ( (sizeof(X)) / (sizeof(X[0])) )
+
+int main() {
+  int a[] = {11,2,4,32,44,5,6, 0};
+  printf("Array befor sort = { ");
+  
+  for(int i=0; i<size_Arr(a); i++)
+  {
+      printf("%d ", a[i]);
+  }
+  printf("}\n");
+  
+  
+  for(int i=0; i<size_Arr(a); i++)
+  {
+      for(int j=0; j<size_Arr(a); j++)
+     {
+         if(a[i]<a[j])
+         {
+            int temp = a[i];
+             a[i] = a[j];
+             a[j] = temp; 
+         }
+         
+     }
+     
+     
+  }
+  
+  printf("Array After sort = { ");
+  for(int i=0; i<size_Arr(a); i++)
+  {
+      printf("%d ", a[i]);
+  }
+  printf("}");
+  
+  
+
+
+										Selection 
+
+#include <stdio.h>
+
+#define size_Arr(X)  ( (sizeof(X)) / (sizeof(X[0])) )
+
+int main() {
+  int a[] = {11,2,4,32,44,5,6, 0};
+  printf("Array befor sort = { ");
+  
+  for(int i=0; i<size_Arr(a); i++)
+  {
+      printf("%d ", a[i]);
+  }
+  printf("}\n");
+  
+  
+  for(int i=0; i<size_Arr(a); i++)
+  {
+      int min = i;
+      for(int j=i; j<size_Arr(a); j++)
+     {
+        if(a[min]>a[j])
+        {
+            min = j;
+            
+        }         
+     }
+     if(min != i)
+     {
+         int temp = a[i];
+         a[i] = a[min];
+         a[min] = temp;
+     }
+     
+  }
+  
+  printf("Array After sort = { ");
+  for(int i=0; i<size_Arr(a); i++)
+  {
+      printf("%d ", a[i]);
+  }
+  printf("}");
+  
+  
+    return 0;
+}
+
+
+
+
+///////////////////////////////////////////////////////////////////////////////////////////////////
+
+
+//////////////////////////////////////////////////////////////////////////////////////
+
+///// Calculating the avarage
+
+#include <stdio.h>
+
+#define ARR_SIZE(X)   (sizeof(X) / sizeof(X[0]))
+
+
+int main() {
+   int arr[] = {2,4,5,7,8,5,3,6};
+   
+   int avarage = 0;
+   for(int i=0; i<ARR_SIZE(arr); i++)
+   {
+       avarage += arr[i];
+        printf("The average %d \n", avarage);
+   }
+   avarage = avarage / ARR_SIZE(arr);
+   printf("The  %d \n", 40/8);
+   printf("The average is %d ", avarage);
+
+    return 0;
+}
+
+
+////////////////////////////////////////////////////////////////////////////////////////
+
+
+///// Find large number and secound large in an array
+#include <stdio.h>
+
+#define ARR_SIZE(X)   (sizeof(X) / sizeof(X[0]))
+
+
+int main() {
+   int arr[] = {2,4,5,7,8,5,3,6};
+   
+   int large = arr[0];
+   int s_large = arr[0];
+   for(int i=0; i<ARR_SIZE(arr); i++)
+   {
+      if(large < arr[i])
+      {
+          s_large = large;
+          large = arr[i];
+      }
+   }
+   
+    printf("The large num is %d and the secound large is %d", large, s_large);
+    return 0;
+}
+
+
+/////////////////////////////////////////////////////////////////////////////////
+
+
+///// copy all elements 
+#include <stdio.h>
+
+#define ARR_SIZE(X)   (sizeof(X) / sizeof(X[0]))
+
+
+int main() {
+   int arr[] = {2,4,5,7,8,5,3,6};
+ 
+  int size = ARR_SIZE(arr);
+    int *arry  = arr; //[size];
+   for(int i=0; i<size; i++)
+   {
+     arry[i] = arr[i];
+   }
+    printf("{ ");
+   for(int i=0; i<size; i++)
+   {
+       printf("%d ", arry[i]);
+   }
+   printf("}");
+    return 0;
+}
+
+
+//////////////////////////////////////////////////////////////////////////
+
+
+
+///// Merge two elements 
+#include <stdio.h>
+
+#define ARR_SIZE(X)   (sizeof(X) / sizeof(X[0]))
+
+
+int main() {
+   int arr[] = {1,2,3,4,5,6,7,8};
+    int arr2[] = {11,12};
+  int size = ARR_SIZE(arr);
+  int size2 = ARR_SIZE(arr2);
+  
+  int merge_arr[size+size2];
+
+//printf("%d ad", arr[size-1]);
+
+for(int i=0; i<size+size2; i++)
+{
+    
+    if(size<=i)
+    {
+        printf("size2 %d \n", i);
+       merge_arr[i] = arr2[i-size]; 
+    }
+    else {
+         printf("%d \n", i);
+        merge_arr[i] = arr[i]; 
+    }
+    
+}
+    printf("{ ");
+    for(int i=0; i<size+size2; i++)
+    {
+        printf("%d ", merge_arr[i]);
+    }
+   printf("}");
+    return 0;
+}
+
+
+
+/////////////////////////////////////////////////////////////////////////
+
+
+
+///// Merge all elements in two arrays
+#include <stdio.h>
+
+#define ARR_SIZE(X)   (sizeof(X) / sizeof(X[0]))
+
+
+int main() {
+   int arr[] = {1,2,3,4,5,6,7,8};
+    int arr2[] = {11,12};
+  int size = ARR_SIZE(arr);
+  int size2 = ARR_SIZE(arr2);
+  
+  int merge_arr[size+size2];
+
+//printf("%d ad", arr[size-1]);
+
+for(int i=0; i<size; i++)
+{
+         printf("%d \n", i);
+        merge_arr[i] = arr[i]; 
+}
+
+for(int i=0; i<size2; i++)
+{
+         printf("%d \n", i);
+        merge_arr[size+i] = arr2[i]; 
+}
+
+    printf("{ ");
+    for(int i=0; i<size+size2; i++)
+    {
+        printf("%d ", merge_arr[i]);
+    }
+   printf("}");
+    return 0;
+}
+
+
+
+///////////////////////////////////////////////////////////////////////////////
+
+///// finding a number (linear search)
+#include <stdio.h>
+
+int main() 
+{
+    int size, num = 7;
+    
+    printf("Enter the size of an array :\n");
+    scanf("%d", &size);
+    int arr[size];
+    printf("Enter the elements of an array :\n");
+    
+    for(int i=0; i<size; i++)
+    {
+       scanf("%d", &arr[i]); 
+    }
+    printf("{");
+    for(int i=0; i<size; i++)
+    {
+       printf(" %d", arr[i]); 
+    }
+    printf(" }");
+    
+    int flag = 1;
+    for(int i=0; i<size; i++)
+    {
+       if(num == arr[i])
+       {
+           flag = 0;
+           printf("\nThe number is present in the arry at the index : %d", i);
+       }
+       else 
+       {
+         flag += 1;  
+       }
+    }
+    
+    if(flag == 0)
+    {
+        printf("\nThe number is not present in the arry");
+    }
+    
+    
+    
+    
+    return 0;
+}
+
+
+
+//////////////////////////////////////////////////////////////////////////////////
+
+
+///// 3D array printing the data
+#include <stdio.h>
+
+#define ARR_SIZE(X) (( sizeof(X)/ sizeof(X[0]) ))
+
+int main() {
+    int arr[2][3][4] = { 
+    {
+ 	{9,8,7,6}, 
+	{5,6,7,8}, 
+	{1,2,3,4} 
+    } , 
+    { 
+	{29,28,27,22}, 
+	{15,16,17,13} ,
+ 	{11,23,4,56} 
+    }
+			};
+    
+    int *ptr;
+    ptr = (int *)arr;
+    
+    // int a 
+    // ptr = &a;
+    
+    int len = ARR_SIZE(arr);
+    printf("\n The size of an array is %d", len);
+   // for(int )
+    
+    return 0;
+}
+
+
+//////////////////////////////////////////////////////////////////////////////////
+
+
+///// Matrix multiplication
+#include <stdio.h>
+
+int main() {
+    int r1,c1,r2,c2;
+    
+    printf("Enter rows and columns of first matrix: ");
+    scanf("%d %d", &r1,&c1);
+    printf("Enter rows and columns of secound matrix: ");
+    scanf("%d %d", &r2,&c2);
+    
+    if (c1 != r2) {
+        printf("Matrix multiplication not possible.\n");
+        return 0;
+    }
+    
+    int a[r1][c1], b[r2][c2], res[r1][c2];
+    
+    printf("Enter elements of second matrix:\n");
+    for(int i=0; i<r1; i++)
+    {
+        for(int j=0; j<c1; j++)
+        {
+            scanf("%d", &a[i][j]);
+        }
+    }
+    
+    for(int i=0; i<r1; i++)
+    {
+        for(int j=0; j<c1; j++)
+        {
+            scanf("%d", &b[i][j]);
+        }
+    }
+    
+ 
+    for(int i=0; i<r1; i++)
+    {
+        for(int j=0; j<c2; j++)
+        {
+            res[i][j] = 0;
+            for(int k=0; k<c1; k++)
+            {
+                res[i][j] += a[i][k] * b[k][j];
+            }
+        }
+    }
+
+    printf("Resultant matrix:\n");
+    for (int i = 0; i < r1; i++) 
+    {
+        for (int j = 0; j < c2; j++)
+        {
+             printf("%d ", res[i][j]);
+        }
+        printf("\n");
+    }
+
+    return 0;
+}
+
+
+
+
+/////////////////////////////////////////////////////////////////////
+
+
+///// Matrix multiplication
+#include <stdio.h>
+
+int main() {
+    int r1,c1,r2,c2;
+    
+    printf("Enter rows and columns of first matrix: ");
+    scanf("%d %d", &r1,&c1);
+    printf("Enter rows and columns of secound matrix: ");
+    scanf("%d %d", &r2,&c2);
+    
+    if (c1 != r2) {
+        printf("Matrix multiplication not possible.\n");
+        return 0;
+    }
+    
+    int a[r1][c1], b[r2][c2], res[r1][c2];
+    
+    printf("Enter elements of first matrix:\n");
+    for(int i=0; i<r1; i++)
+    {
+        for(int j=0; j<c1; j++)
+        {
+            scanf("%d", &a[i][j]);
+        }
+    }
+      printf("Enter elements of second matrix:\n");
+    for(int i=0; i<r1; i++)
+    {
+        for(int j=0; j<c1; j++)
+        {
+            scanf("%d", &b[i][j]);
+        }
+    }
+     printf("First matrix\n");
+    for(int i=0; i<r1; i++)
+    {
+        for(int j=0; j<c1; j++)
+        {
+            printf("%d ", a[i][j]);
+        }
+        printf("\n");
+    }
+    printf("Secound matrix\n");
+    for(int i=0; i<r1; i++)
+    {
+        for(int j=0; j<c1; j++)
+        {
+            printf("%d ", b[i][j]);
+        }
+        printf("\n");
+    }
+    
+ 
+    for(int i=0; i<r1; i++)
+    {
+        for(int j=0; j<c2; j++)
+        {
+            res[i][j] = 0;
+            for(int k=0; k<c1; k++)
+            {
+                res[i][j] += a[i][k] * b[k][j];
+            }
+        }
+    }
+
+    printf("Resultant matrix:\n");
+    for (int i = 0; i < r1; i++) 
+    {
+        for (int j = 0; j < c2; j++)
+        {
+             printf("%d ", res[i][j]);
+        }
+        printf("\n");
+    }
+
+    return 0;
+}
+
+
+
+
+
+/////////////////////////////////////////////////////////////////////////
+
+
+///// assending and dissending order 
+#include <stdio.h>
+
+#define p printf
+#define s scanf
+#define  Arr_size(X) ( (sizeof(X))/(sizeof(X[0])) )
+
+int main() {
+    int ary[] = {1,2,3,4,5,6,7,8,9};
+    int *ptr = ary;
+    for(int i=0; i<Arr_size(ary); i++)
+    {
+        p("%d ", ary[i]);
+    }
+
+    for(int i=0; i<Arr_size(ary); i++)
+    {
+        for(int j=0; j<Arr_size(ary); j++)
+        {
+            if(ary[i] > ary[j])
+            {
+                int temp = ary[i];
+                ary[i] = ary[j];
+                ary[j] = temp;
+            }
+        }
+    }
+    printf("\n");
+    for(int i=0; i<Arr_size(ary); i++)
+    {
+        p("%d ", ary[i]);
+    }
+    
+    return 0;
+}
+
+
+//////////////////////////////////////////////////////////////////////////
+
+///// String Copy
+
+
+// Online C compiler to run C program online
+#include <stdio.h>
+#include <string.h>
+#include <stdlib.h>
+
+#define Arr_size(X)     ( sizeof(X) / sizeof(X[0]) )
+
+char* string_rev(char str[]);
+
+int main() {
+   
+   char *p = "AMBIENCE_DEVICE";
+   
+   char *ptr = p;
+   
+   int i = 0;
+   
+   while(*ptr != '\0')
+   {
+       i++;
+       ptr++;
+   }
+   
+   printf("Array size %d and string is %s and size %d \n",strlen(p), p, i);
+   
+   char *revstr = string_rev(p);
+   
+   printf("reverse string %s", revstr);
+
+    return 0;
+}
+
+char* string_rev(char str[])
+{
+  char *r = (char*)malloc(strlen(str) + 1);
+  int i;
+  for(i=0; i<strlen(str); i++)
+  {
+      r[i] = str[strlen(str)-1-i];
+  }
+  r[i] = '\0';
+  
+  
+  return r;
+}
+
+
+
+
+
+/////////////////////////////////////////////////////////////////////
+
+
+///// Substring finding in the string 
+
+#include <stdio.h>
+#include <string.h>
+
+int main() {
+    // Write C code here
+    //printf("Try programiz.pro");
+    const char str[] = "Try Code Execution in compiler";
+    
+    const char sub_str[] = "ode";
+    
+    int str_len = strlen(str);
+    int sub_str_len = strlen(sub_str);
+    printf("The str len is %d \nThe sub str len is %d \n", str_len, sub_str_len);
+    
+    if(str_len >= sub_str_len) 
+    {
+        int i=0;
+        
+        int start = 0;
+        for(i=0; str[i] != '\0'; i++)
+        {
+            // printf("i=%d \n", i);
+            int j=0;
+            int start = i;
+            while(str[i+i] != '\0' && sub_str[j] != '\0'  && str[i+j] == sub_str[j])
+            {
+                j++;
+            }
+            if (sub_str[j] == '\0') {
+            printf("Index: %d\n", start);
+            return 0;
+        }
+
+        }
+    
+    }
+    
+        
+    
+
+    return 0;
+}
+
+////////////////////////////////////////////////////////////////////////////.
+
+
+///// Substring finding in the string   
+
+#include <stdio.h>
+#include <string.h>
+
+int find_sub_string(char *str, char *sub_str);
+
+int main()
+{
+    char *str = "Stop Copy Pasting The code you dont actually understand";
+    char *sub_str = "Thecode";
+    
+    int index = find_sub_string(str, sub_str);
+    
+    if(index != -1)
+    {
+        printf("The substring is found at index %d \n", index);
+    }
+    else
+    {
+        printf("The substring is not found");
+    }
+    
+    return 0;
+}
+
+int find_sub_string(char *str, char *sub_str)
+{
+    printf("%s \n", str);
+      printf("%s \n", sub_str);
+      int i=0;
+      int j=0;
+      int start = 0;
+      for( i=0; str[i] != '\0'; i++)
+      {
+          
+          while(str[i+j] != '\0' && sub_str[j] != '\0' && str[i+j] == sub_str[j])
+          {
+              j++;
+              start = i;
+          }
+          if(sub_str[j] == '\0')
+          {
+              printf("%d ", start);
+              
+              return start;
+          }
+      }
+      
+      return -1;
+    
+}
+
+
+
+
+//////////////////////////////////////////////////////////////////////////
+
+
+//Reverse the word in a string
+
+
+#include <stdio.h>
+#include <string.h>
+
+void reverse_word(char str[], int start, int end);
+
+void reverse_word(char str[], int start, int end)
+{
+    while(start < end)
+    {
+        int temp = str[start];
+        str[start] = str[end];
+        str[end] = temp;
+        start++;
+        end--;
+        
+    }
+}
+
+
+int main() {
+    
+char str[] = "Try Code Execution in compiler";
+    
+    int str_len = strlen(str);
+    printf("The str len is %d \n", str_len);
+    
+    int start = 0; 
+    int i = 0;
+    while(str[i] != '\0')
+    {
+        if(str[i] == ' ') {
+            reverse_word(str, start, i-1);
+            start = i+1;
+        }
+       i++;
+    }
+    reverse_word(str, start, i-1);
+    printf("Reversed string: %s\n", str);
+    return 0;
+}
+
+
+//////////////////////////////////////////////////////////////////////////
+
+
+
+//3D Array
+#include <stdio.h>
+
+int main() {
+    int arry[2][3][4] = 
+    {
+       { {1,2,3,4},
+        {5,6,7,8},
+        {9,10,11,12}
+       },
+       { {1,2,3,4},
+        {5,6,7,8},
+        {9,10,11,12}u8
+       }
+    };
+    
+    for(int i=0; i<2; i++)
+    {
+        printf("{ \n");
+        for(int j=0; j<3 ;j++)
+        {
+            printf(" { ");
+            for(int k=0; k<4; k++)
+            {
+                printf("%d ",arry[i][j][k]);
+            }
+            printf("} \n");
+        }
+        printf("} \n");
+    }
+    
+    
+    return 0;
+}
+
+
+//83310 35667 -> Punarjan Ayurvedh Hospital
+
+1234567890-
+
+
+////////////////////////////////////////////////////////////////////////
+
+
+
+
+

@@ -529,6 +529,288 @@ int string_cmp(const char *ch, const char *cha)
 
 
 
+// concatenation logic with pointer and while loop
+
+char *str_cn( char *c,  char *ch)
+{
+    // int i=0,j=0;
+    // while(c[i]!='\0')
+    //     i++;
+    // while(ch[j]!='\0') {
+    //     c[i] = ch[j];
+    //     i++;
+    //     j++;
+    // }
+    // c[i] = '\0';
+
+     printf("string of c = %s and ch = %s \n", c, ch);
+    char *start = c;
+    while(*c != '\0') {
+       // printf("Concatenated string: %c\n", *c);
+        c++;
+    }
+    while(*ch != '\0') {
+        *c = *ch;
+        printf("Concatenated string: %c\n", *c);
+        c++;
+        ch++;
+    }
+    *c = '\0';
+
+     printf("Concatenated string: %s\n", start);
+    printf("string of c = %s and ch = %s \n", c, ch);
+    retur start;
+}
 
 
+// concatenation string before the string
 
+// Online C compiler (editor)
+// Write and run C online using this editor.
+
+#include <stdio.h>
+#include <string.h>
+#include <stdlib.h>
+
+int string_len(const char *cha);
+void string_cmpare(const char *ch, const char *cha);
+int string_cmp(const char *ch, const char *cha);
+void str_cn( char *c,  char *ch);
+int main() {
+
+    // char *str;
+     char arr[] = "12345";
+    char *str = "ABCDE";
+
+    printf("copied string %s and original string %s \n", str, arr);
+    printf("copied string %d and original string %d \n", strlen(str), strlen(arr));
+
+    str_cn(str, arr);
+    
+    return 0;
+}
+
+int string_len(const char *cha)
+{
+    if(*cha == '\0')
+        return 0;
+
+    return 1 + string_len(cha + 1);
+}
+
+void str_cn( char *c,  char *ch)
+{
+   
+
+     printf("string of c = %s and ch = %s \n", c, ch);
+    char *start = c;
+   
+    int len = strlen(ch)-1;
+
+    printf("Adder length is %d \n", len);
+    while(len >= 0) {
+        ch--;
+        len--;
+    }
+    char *first = ch;
+    while(*c != '\0') {
+        printf("Char ch %c and c %c \n", *ch, *c);
+        *ch = *c;
+        c++;
+        ch++;
+        
+    }
+    while(*ch != '\0') {
+        printf("%c \n", *ch);
+        ch++;
+    }
+    *ch = '\0';
+      
+    printf("Concatenated string: %s\n", first);
+    printf("string of c = %s and ch = %s \n", c, ch);
+}
+
+
+// Concatenated Using pointer return / address returning 
+
+// Online C compiler (editor)
+// Write and run C online using this editor.
+
+#include <stdio.h>
+#include <string.h>
+#include <stdlib.h>
+
+int string_len(const char *cha);
+void string_cmpare(const char *ch, const char *cha);
+int string_cmp(const char *ch, const char *cha);
+char *str_cn( char *c,  char *ch);
+int main() {
+
+    // char *str;
+     char arr[] = "12345";
+    char *str = "ABCDE";
+
+    printf("copied string %s and original string %s \n", str, arr);
+    printf("copied string %d and original string %d \n", strlen(str), strlen(arr));
+
+    char *ptr = str_cn(str, arr);
+
+    printf("Printing the returned string %s \n", ptr);
+    
+    return 0;
+}
+
+int string_len(const char *cha)
+{
+    if(*cha == '\0')
+        return 0;
+
+    return 1 + string_len(cha + 1);
+}
+
+char *str_cn( char *c,  char *ch)
+{
+   
+
+     printf("string of c = %s and ch = %s \n", c, ch);
+    char *start = c;
+   
+    int len = strlen(ch)-1;
+
+    printf("Adder length is %d \n", len);
+    while(len >= 0) {
+        ch--;
+        len--;
+    }
+    char *first = ch;
+    while(*c != '\0') {
+        printf("Char ch %c and c %c \n", *ch, *c);
+        *ch = *c;
+        c++;
+        ch++;
+        
+    }
+    while(*ch != '\0') {
+        printf("%c \n", *ch);
+        ch++;
+    }
+    *ch = '\0';
+      
+    printf("Concatenated string: %s\n", first);
+    printf("string of c = %s and ch = %s \n", c, ch);
+    return first;
+}
+
+// Upper case to lower case and lower case to upper case
+
+// Upper to lower and lower to upper conversion 
+
+#include <stdio.h>
+
+
+int main()
+{ 
+    char str[] = "BhargavAmgoth";
+
+    //will not work with direct char *str =  "BhargavAmgoth"; insted you take an array and pointer and assign the array address to pointer then the modification will be possible; like below, try once with this char *str =  "BhargavAmgoth"; you will experience the problem; 
+    // char arr[] = "BhargavAmgoth";
+    // char *str = arr;
+
+   
+
+    for(int i=0; str[i]!='\0'; i++) {
+
+        if(str[i] >= 'a' && str[i] <= 'z')
+        {
+            char temp = str[i];
+            str[i] = (char)(str[i] - 32);
+        }
+        else if(str[i] >= 'A' && str[i] <= 'Z') {
+
+            str[i] = (char)(str[i] + 32);
+        }
+    }
+
+        printf("Converted string %s \n", str);
+
+    return 0;
+}
+
+// Using the pointer return and using the cal by refence changeing the upper to lower and lower to upper
+
+// Upper to lower and lower to upper conversion 
+
+#include <stdio.h>
+char *toggle_uper_lower(char *str);
+
+int main()
+{ 
+    char cha[] = "BhargavAmgoth";
+
+   
+    char *toggled = toggle_uper_lower(cha);
+    printf("COnverted string by reference %s\n", cha);
+    printf("Converted string by pointer return %s \n", toggled);   
+
+    return 0;
+}
+
+
+char *toggle_uper_lower(char *str)
+{
+    for(int i=0; str[i]!='\0'; i++) {
+
+        if(str[i] >= 'a' && str[i] <= 'z')
+        {
+            char temp = str[i];
+            str[i] = (char)(str[i] - 32);
+        }
+        else if(str[i] >= 'A' && str[i] <= 'Z') {
+
+            str[i] = (char)(str[i] + 32);
+        }
+    }
+
+        printf("Converted string %s \n", str);
+
+    return str;
+}
+
+
+// lower to upper upper to lower ang toggleing upper and lower using bitwiste
+
+// Upper to lower and lower to upper conversion 
+
+#include <stdio.h>
+#include <string.h>
+char *toggle_uper_lower(char *str);
+
+int main()
+{ 
+    char cha[] = "BhargavAmgoth";
+    
+    char *toggled = toggle_uper_lower(cha);
+    // printf("COnverted string by reference %s\n", cha);
+    // printf("Converted string by pointer return %s \n", toggled);   
+
+    return 0;
+}
+
+
+char *toggle_uper_lower(char *str)
+{
+    char low[strlen(str)], up[strlen(str)], tog[strlen(str)];
+    for(int i=0; str[i]!='\0'; i++) {
+         low[i] = (char)((str[i] | 0x20));
+       // printf("%c", low[i]);
+         tog[i] = (char)((str[i] ^ 0x20));
+       // printf("%c", up[i]);
+         up[i] = (char)((str[i] & ~0x20));
+       // printf("%c", up[i]);
+    }
+    printf("Low string = %s \nToggle string = %s\nUpeer string = %s\n", low, tog, up);
+
+    return str;
+}
+
+// 
